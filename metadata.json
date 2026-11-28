@@ -1,0 +1,12 @@
+{
+  "name": "Remix Remix FocoRec — Estudio de Grabación",
+  "description": "Aplicación de grabación de pantalla, cámara con máscaras personalizables, mezcla de audio y exportación multiformato.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
